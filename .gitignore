@@ -1,0 +1,32 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+*.js.map
+*.tgz
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Environments
+.env
+.npmrc
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# n8n generated files (if any in source folders)
+nodes/**/*.js
+credentials/**/*.js
+
+# Keep project status/changes for now unless user explicitly wants to hide them
+README-CHANGES.md
+README-STATUS.md
+
+

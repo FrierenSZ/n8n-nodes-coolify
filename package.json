@@ -1,0 +1,53 @@
+{
+	"name": "@frierensz_/n8n-nodes-coolify",
+	"version": "0.1.17",
+	"description": "n8n community nodes for Coolify — self-hosting platform. Deploy apps, databases & services via the Coolify API.",
+	"license": "MIT",
+	"homepage": "https://github.com/FrierenSZ/n8n-nodes-coolify",
+	"keywords": [
+		"n8n-community-node-package",
+		"coolify",
+		"self-hosting",
+		"deployment",
+		"devops"
+	],
+	"author": {
+		"name": "FrierenSZ_",
+		"email": "ghipolitomonteiro@gmail.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/FrierenSZ/n8n-nodes-coolify.git"
+	},
+	"main": "index.js",
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "n8n-node build --watch",
+		"dev": "n8n-node dev",
+		"format": "prettier nodes credentials --write",
+		"prepublishOnly": "npm run build"	
+	},
+	"files": [
+		"dist",
+		"README.md"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"credentials": [
+			"dist/credentials/CoolifyApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Coolify/Coolify.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"@types/node": "^18.0.0",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
